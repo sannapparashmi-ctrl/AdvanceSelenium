@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-13T13:05:22 IST" name="Suite" finished-at="2026-04-13T13:05:53 IST" duration-ms="31342">
+    <groups>
+    </groups>
+    <test started-at="2026-04-13T13:05:22 IST" name="Test" finished-at="2026-04-13T13:05:53 IST" duration-ms="31342">
+      <class name="POM_TC.HardAssertion">
+        <test-method signature="hardAssertTest()[pri:0, instance:POM_TC.HardAssertion@3cd3e762]" started-at="2026-04-13T13:05:22 IST" name="hardAssertTest" finished-at="2026-04-13T13:05:53 IST" duration-ms="31299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hardAssertTest -->
+      </class> <!-- POM_TC.HardAssertion -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
